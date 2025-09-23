@@ -2,9 +2,9 @@ import React, { useState, useEffect } from "react";
 
 const ROWS = 15;
 const COLS = 20;
-const SPEED = 100; // ms per frame
+const SPEED = 120;
 
-// Utility: generate random color in hsl for variety
+
 const getRandomColor = () => {
   const hue = Math.floor(Math.random() * 360);
   return `hsl(${hue}, 100%, 50%)`;
